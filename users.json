@@ -1,0 +1,12 @@
+{
+    "admin": {
+        "salt": "abc123",
+        "password_hash": "1aed3aa443eceb970ed64b81eb7c59729aab72b3de0691d7e8288aaf9a1483a4",
+        "role": "admin"
+    },
+    "auditor": {
+        "salt": "xyz789",
+        "password_hash": "698b3fab822846dbf0d37c6b49576a04cc1c8c71c9958c79151cb33874b645c9",
+        "role": "auditor"
+    }
+}
